@@ -1,16 +1,20 @@
 # Olá, eu sou Raphael Santos França Oliveira 👋
 
-**Desenvolvedor Python | Dados, Automação e BI**
+**Desenvolvedor Web | Python · JavaScript · React | HTML · CSS · SQL | Automação e BI**
 
-Transformo planilhas e bases operacionais em dashboards, relatórios automatizados e decisões mais rápidas. Até dezembro de 2026, atuei em analytics comercial e operações de vendas na Cabral & Sousa (distribuidora Mondelēz), com dados, KPIs e relatórios para 3 equipes de vendas (24 representantes), painéis diários de abertura/fechamento e automações que reduziram a montagem de relatórios executivos de horas para minutos.
+Desenvolvimento web é meu foco e o que eu gosto de fazer: construir aplicações completas, do back-end à interface, com Python, JavaScript, React, HTML, CSS, Flask, Node.js e APIs REST. Também tenho experiência acadêmica com Java.
 
-🎓 Concluindo o Bacharelado em Sistemas de Informação no IFBA Campus Vitória da Conquista (colação prevista para mar/abr 2027). Meu TCC, o **DashGen** — sistema web que gera dashboards automaticamente a partir de planilhas — foi aprovado com **nota 10**.
+Meu projeto mais representativo é o **DashGen**, meu TCC: um sistema web que gera dashboards automaticamente a partir de planilhas (Python, Flask, Pandas, React, Chart.js e MongoDB), aprovado com **nota 10** — desenvolvimento web aplicado a dados.
 
-📍 Vitória da Conquista/BA · 🌎 Em busca ativa de oportunidade remota no Brasil em **Python, Dados ou BI**
+Dados, automação e BI fazem parte da minha experiência: até dezembro de 2026, atuei em analytics comercial e operações de vendas na Cabral & Sousa (distribuidora Mondelēz), com KPIs e relatórios para 3 equipes de vendas (24 representantes), painéis diários e automações que reduziram relatórios executivos de horas para minutos.
+
+🎓 Concluindo o Bacharelado em Sistemas de Informação no IFBA Campus Vitória da Conquista (colação prevista para mar/abr 2027).
+
+📍 Vitória da Conquista/BA · 🌎 Em busca ativa de oportunidade remota em **desenvolvimento web (full stack/front-end)**, também aberto a **Dados/BI** — Brasil e internacional (inglês intermediário)
 
 ## 🚀 Projetos em destaque
 
-- **[TCC — DashGen](https://github.com/RaphaelFranca1859/TCC)** — geração automática de dashboards a partir de planilhas (Python, Flask, Pandas, React, Chart.js, MongoDB).
+- **[TCC — DashGen](https://github.com/RaphaelFranca1859/TCC)** — aplicação web que gera dashboards a partir de planilhas (Python, Flask, Pandas, React, Chart.js, MongoDB).
 - **[Acompanhamento de Vendas](https://github.com/RaphaelFranca1859/acompanhamento-vendas)** — acompanhamento comercial com indicadores de vendas.
 - **[Dashboard Comercial](https://github.com/RaphaelFranca1859/dashboard-comercial)** — painel de KPIs comerciais.
 - **[Painel Executivo](https://github.com/RaphaelFranca1859/painel-executivo)** — visão executiva de indicadores.
@@ -20,9 +24,9 @@ Transformo planilhas e bases operacionais em dashboards, relatórios automatizad
 
 ## 🛠️ Stack
 
-**Dados & BI:** Python · SQL · Pandas · ETL · Power BI (DAX) · Power Query · Excel avançado · Streamlit · Plotly · web scraping
+**Desenvolvimento web:** Python · JavaScript · React · HTML · CSS · Flask · Node.js · APIs REST · Java (acadêmico)
 
-**Desenvolvimento:** JavaScript · Flask · Node.js · React · APIs REST
+**Dados & BI:** SQL · Pandas · ETL · Power BI (DAX) · Power Query · Excel avançado · Streamlit · Plotly · web scraping
 
 **Bancos & ferramentas:** MySQL · SQLite · MongoDB · Docker · Git/GitHub
 
